@@ -1,0 +1,25 @@
+{
+ "name": "Heykel, Bursa (Türkiye)",
+ "lat": 40.1829728,
+ "lon": 29.0660047,
+ "crs_used": "EPSG:32635",
+ "catchment_ha": {
+  "5": 20.8,
+  "10": 108.8,
+  "15": 261.7
+ },
+ "nearest_min": {
+  "Grocery": 1.2,
+  "Park": 8.8,
+  "Pharmacy": 1.8,
+  "Public transport": 0.0,
+  "School": 9.6
+ },
+ "within_10_min": {
+  "Grocery": 18,
+  "Park": 2,
+  "Pharmacy": 27,
+  "Public transport": 30,
+  "School": 1
+ }
+}

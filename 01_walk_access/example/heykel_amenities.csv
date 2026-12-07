@@ -1,0 +1,136 @@
+category,name,walk_min,network_m
+Grocery,Peynirci Baba,1.2,97
+Grocery,CarrefourSA,2.9,230
+Grocery,Gelen Shop,3.6,284
+Grocery,Tuz Pazarı Çarşısı,4.3,340
+Grocery,,4.5,359
+Grocery,A101,5.5,442
+Grocery,Şok,5.9,475
+Grocery,Şok,6.3,504
+Grocery,Seyhan Ekspres,6.4,515
+Grocery,Şok,6.9,552
+Grocery,A101,7.3,584
+Grocery,Şok,7.7,618
+Grocery,BİM,7.7,618
+Grocery,Çardak market,8.2,659
+Grocery,A101,8.7,699
+Grocery,Seyhan Ekspres,8.7,700
+Grocery,ŞOK,9.6,764
+Grocery,Şok,9.8,788
+Grocery,Yılpaş Market,10.3,821
+Grocery,Peynirci baba,11.2,895
+Grocery,Bulut Market,12.7,1018
+Grocery,BİM,12.7,1019
+Grocery,Migros,13.0,1040
+Grocery,yaren sp.,13.3,1067
+Grocery,Akuğur,13.3,1064
+Grocery,Şok,13.3,1062
+Grocery,Kardeşler market,13.9,1114
+Grocery,Yuva Market,14.0,1120
+Grocery,,14.1,1125
+Grocery,Onur-Umurbey,14.3,1141
+Park,,8.8,708
+Park,,9.2,736
+Park,Ali Paşa Çocuk Parkı,10.4,835
+Park,,10.9,871
+Park,Merve Çocuk Parkı,10.9,869
+Park,Kanberler Parkı,12.3,986
+Park,,12.5,1003
+Park,Temenyeri Parkı,12.5,1003
+Park,,13.8,1108
+Park,,13.9,1109
+Park,,14.2,1139
+Park,,14.5,1163
+Pharmacy,Havan Eczanesi,1.8,143
+Pharmacy,Karakız Eczanesi,2.9,230
+Pharmacy,Uludağ Eczanesi,3.1,245
+Pharmacy,Uraş Eczanesi,3.9,312
+Pharmacy,Nergis Eczanesi,4.5,359
+Pharmacy,Mine Eczanesi,4.6,364
+Pharmacy,Serdar Eczanesi,5.0,401
+Pharmacy,Yaşam Eczanesi,5.8,463
+Pharmacy,Bursa Eczanesi,5.8,461
+Pharmacy,Yeni Dayıoğlu Eczanesi,5.9,472
+Pharmacy,Aksoy Eczanesi,6.1,488
+Pharmacy,Coşkun Eczanesi,6.2,500
+Pharmacy,Setbaşı Eczanesi,6.7,537
+Pharmacy,Kahraman Eczanesi,6.7,537
+Pharmacy,Günay Eczanesi,7.7,619
+Pharmacy,Elif Eczanesi,8.2,653
+Pharmacy,Cansu Eczanesi,8.4,671
+Pharmacy,Cumhuriyet Eczanesi,9.0,719
+Pharmacy,Güney Eczanesi,9.2,733
+Pharmacy,Safir Eczanesi,9.3,745
+Pharmacy,Reyhan Eczanesi,9.4,753
+Pharmacy,Itır Eczanesi,9.5,759
+Pharmacy,Kısmet Eczanesi,9.5,756
+Pharmacy,Mergen Eczanesi,9.6,764
+Pharmacy,Tapan Eczanesi,9.8,780
+Pharmacy,Aktaroğlu Eczanesi,9.9,791
+Pharmacy,Sağlık Eğitim Eczanesi,9.9,791
+Pharmacy,Tahtakale Ömür Eczanesi,10.2,815
+Pharmacy,Antik Eczanesi,10.4,833
+Pharmacy,Meydancık Eczanesi,10.5,843
+Pharmacy,Yeşil Eczanesi,11.0,882
+Pharmacy,Maksem Sağlık Eczanesi,11.4,914
+Pharmacy,Maksem Eczanesi,11.4,914
+Pharmacy,Dilek Eczanesi,12.2,980
+Pharmacy,Plaza Eczanesi,12.6,1008
+Pharmacy,Uşun Eczanesi,12.6,1009
+Pharmacy,Lokman Eczanesi,12.9,1033
+Pharmacy,İlim Eczanesi,13.8,1102
+Pharmacy,Adnanbey Eczanesi,13.9,1109
+Pharmacy,Umurbey Eczanesi,14.3,1141
+Pharmacy,Bulvar Eczanesi,14.3,1146
+Pharmacy,Yunus Emre Eczanesi,14.7,1174
+Public transport,Heykel,0.0,0
+Public transport,T1-Heykel,0.0,0
+Public transport,Heykel 2. Peron,1.9,154
+Public transport,4. Peron,2.7,217
+Public transport,,4.2,337
+Public transport,T3-Tuzpazarı,4.3,342
+Public transport,T3-Tuzpazarı,4.3,342
+Public transport,T1-Ulucami,5.1,405
+Public transport,İnegöl Çarşısı Peron 1,5.8,463
+Public transport,İnegöl Çarşısı Peron 2,5.8,463
+Public transport,Mavikose,5.8,461
+Public transport,İnegöl Çarşısı Peron 3,5.9,476
+Public transport,Ulu Cami,6.2,498
+Public transport,T3-Çancılar,6.3,507
+Public transport,T1-Kayhan,6.4,513
+Public transport,Maviköşe,6.7,537
+Public transport,T3-Kozahan,7.0,561
+Public transport,,7.2,573
+Public transport,Ördekli Kültür Merkezi,7.2,579
+Public transport,,7.7,616
+Public transport,,8.4,672
+Public transport,Demirtaşpaşa / Abdal,8.4,670
+Public transport,,8.8,701
+Public transport,Timurtaş Paşa 3,8.8,702
+Public transport,,9.2,739
+Public transport,T1-Timurtaşpaşa,9.8,786
+Public transport,Timurtaş Paşa 2,9.8,786
+Public transport,Timurtaş Paşa 1,9.8,786
+Public transport,T3-Gökdere/Panorama,10.0,799
+Public transport,T3-Gökdere/Panorama,10.0,799
+Public transport,T1-Demirtaşpaşa,10.1,810
+Public transport,,10.2,815
+Public transport,T3-Zafer Plaza/Pirinç Han,10.4,833
+Public transport,Şehreküstü,11.0,878
+Public transport,,11.4,913
+Public transport,T1-Gazcılar,11.5,923
+Public transport,,11.6,927
+Public transport,,11.8,944
+Public transport,Şehreküstü 2,11.8,945
+Public transport,Şehreküstü 1,12.2,976
+Public transport,,12.4,989
+Public transport,Tophane,12.7,1019
+Public transport,,13.3,1064
+Public transport,Namazgah,13.7,1097
+Public transport,Namazgah,13.8,1102
+Public transport,T3-Meydancık,14.3,1144
+Public transport,Fevzi Çakmak Caddesi 3,14.5,1162
+School,Demirtaşpaşa Mesleki ve Teknik Anadolu Lisesi,9.6,769
+School,Demirtaş Paşa İlkokulu,11.0,880
+School,Cem Sultan Anadolu İmam Hatip Lisesi,14.4,1148
+School,Namazgah İhsan Dikmen İlkokulu,14.5,1160
